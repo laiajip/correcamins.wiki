@@ -23,21 +23,35 @@
 
 # Llistin
 **Llistin (id_persona, telefon)**
+* PK: id_persona, telefon
+* FK: id_persona --> id_persona(Persones)
+* FK: telefon --> telefon(Telefons)
 
 # Telefons
 **Telefons (telefon)**
+* PK: telefon
 
 # Mail_llistin
 **Mail_llistin (id_persona, mail)**
+* PK: id_persona, mail
+* FK: id_persona --> id_persona(Persones)
+* FK: mail --> mail(Mails)
 
 # Mails
 **Mails (mail)**
+* PK: mail
 
 # Grups
 **Grups (id_grup, nom, curs_inici, curs_final)**
+* PK: id_grup
+* FK: curs_inici --> curs(Cursos)
+* FK: curs_final --> curs(Cursos)
 
 # Cursos
 **Cur (curs)**
+PK: curs
 
 # Monitors
 **Monitors (id_monitors, nom, data_neixement, titulacio, id_grup)**
+PK: id_monitors
+FK: id_grup --> id_grup(Grups)
