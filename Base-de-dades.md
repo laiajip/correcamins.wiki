@@ -1,5 +1,5 @@
 # Esdeveniments
-**Esdeveniments ()**
+**Esdeveniments (id_esdevenimen, nom, data_inici, data_fi, lloc, descripcio)**
 
 # Participants
 **Participants ()**
