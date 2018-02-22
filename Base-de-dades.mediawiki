@@ -1,1 +1,2 @@
 ==Esdeveniments==
+Esdeveniments (id_esdeveniments, Nom, Data_Inici, Data_Fi, LLoc, Descripcio)
