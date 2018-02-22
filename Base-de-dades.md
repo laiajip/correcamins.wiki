@@ -5,7 +5,7 @@ AK: descripcio
 
 # Participants
 **Participants (id_esdevenimen, id_persones, tipus)**
-1. PK: id_esdevenimen, id_persones
+* PK: id_esdevenimen, id_persones
 * FK: id_esdevenimen --> id_esdevenimen(Esdeveniments)
 * FK: id_persones --> id_persones(Persones)
 * FK: tipus --> tipus(Estatus)
