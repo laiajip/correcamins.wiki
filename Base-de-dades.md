@@ -1,8 +1,14 @@
 # Esdeveniments
 **Esdeveniments (id_esdevenimen, nom, data_inici, data_fi, lloc, descripcio)**
+PK: id_esdevenimen
+AK: descripcio
 
 # Participants
 **Participants (id_esdevenimen, id_persones, tipus)**
+PK: id_esdevenimen, id_persones
+FK: id_esdevenimen --> id_esdevenimen(Esdeveniments)
+FK: id_persones --> id_persones(Persones)
+FK: tipus --> tipus(Estatus)
 
 # Estatus
 **Estatus (tipus,color)**
