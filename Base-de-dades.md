@@ -16,7 +16,10 @@
 * AK: color
 
 # Persones
-**Persones (id_persones, nom, data_de_neix, id_grup, curs, pertany, drets_d'imatge)**
+**Persones (id_persona, nom, data_de_neix, id_grup, curs, pertany, drets_d'imatge)**
+* PK: id_persona
+* FK: id_grup --> id_grup(Grups)
+* FK: curs --> curs(Cursos)
 
 # Llistin
 **Llistin (id_persona, telefon)**
