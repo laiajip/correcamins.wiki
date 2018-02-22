@@ -49,9 +49,9 @@
 
 # Cursos
 **Cur (curs)**
-PK: curs
+* PK: curs
 
 # Monitors
 **Monitors (id_monitors, nom, data_neixement, titulacio, id_grup)**
-PK: id_monitors
-FK: id_grup --> id_grup(Grups)
+* PK: id_monitors
+* FK: id_grup --> id_grup(Grups)
