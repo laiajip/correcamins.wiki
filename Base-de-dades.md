@@ -1,3 +1,4 @@
+
 # Esdeveniments
 **Esdeveniments (id_esdevenimen, nom, data_inici, data_fi, lloc, descripcio)**
 * PK: id_esdevenimen
