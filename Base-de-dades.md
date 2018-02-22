@@ -12,6 +12,8 @@
 
 # Estatus
 **Estatus (tipus,color)**
+* PK: tipus
+* AK: color
 
 # Persones
 **Persones (id_persones, nom, data_de_neix, id_grup, curs, pertany, drets_d'imatge)**
