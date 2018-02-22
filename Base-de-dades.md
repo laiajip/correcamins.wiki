@@ -1,4 +1,3 @@
-![](https://drive.google.com/open?id=15CKQPfro2QahTiIC0VB1sW0F8M2Q-kCy)
 # Esdeveniments
 **Esdeveniments (id_esdevenimen, nom, data_inici, data_fi, lloc, descripcio)**
 * PK: id_esdevenimen
