@@ -1,16 +1,17 @@
 = Installacio =
-== Instalacio Nginx ==
+==1. Instalacio Nginx ==
 <source>
-sudo apt-get install nginx
+sudo apt install nginx
 </source>
-== Instalacio MariaDB  ==
+==2. Instalacio MariaDB  ==
 <source>
-sudo apt-get install mariadb-server
+sudo apt install mariadb-server
 </source>
-=== Password per al root ===
+=== 2.1. Password per al root ===
 <source>
+mysql_secure_installation
+</source>
 
-</source>
 
 
 === Permetre login sense necesitat de root=
