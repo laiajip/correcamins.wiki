@@ -9,7 +9,7 @@ sudo apt install mariadb-server
 </source>
 === 2.1. Password per al root ===
 <source>
-mysql_secure_installation
+sudo mysql_secure_installation
 </source>
 
 
