@@ -4,6 +4,15 @@
 sudo apt-get install nginx
 </source>
 == Instalacio MariaDB  ==
-`sudo apt-get install mariadb-server`
+<source>
+sudo apt-get install mariadb-server
+</source>
+=== Password per al root ===
+<source>
+
+</source>
+
+
+=== Permetre login sense necesitat de root=
 
 ===
