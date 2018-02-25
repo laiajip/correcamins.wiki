@@ -1,3 +1,3 @@
-<syntaxhighlight lang=c style="border:3px dashed blue">
+<source lang=c style="border:3px dashed blue">
 sudo apt-get install nginx
-</syntaxhighlight>
+</source>
