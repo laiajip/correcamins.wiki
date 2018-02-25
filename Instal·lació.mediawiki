@@ -1,0 +1,10 @@
+= Installacio =
+== Instalacio Nginx ==
+<source lang="mysqle">
+`sudo apt-get install nginx`
+}
+</source>
+== Instalacio MariaDB  ==
+`sudo apt-get install mariadb-server`
+
+===
