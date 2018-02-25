@@ -1,0 +1,3 @@
+<source lang="bash" color="red">
+sudo apt-get install nginx
+</source>
