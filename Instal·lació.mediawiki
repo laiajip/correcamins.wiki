@@ -1,3 +1,0 @@
-<source lang="javascript" line start="1" highlight="1-2">
-sudo apt-get update
-</source>
