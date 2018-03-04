@@ -1,5 +1,5 @@
 ==Índex de consultes SQL==
-===Verificació d'usuari (#001)===
+===Verificació d'usuari (#xxx)===
 <source lang="sql">
 
 </source>
