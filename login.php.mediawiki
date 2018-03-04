@@ -1,5 +1,6 @@
 ==Índex de consultes SQL==
 <source lang="sql">
+===Verificació d'usuari===
 call login('$user_name','$pass_encipt')
 </source>
 ==Dependències de fitxers==
