@@ -1,3 +1,5 @@
+==Índex de consultes SQL==
+
 ==Dependències de fitxers==
 ===php===
 *[[config.php|config.php]]
