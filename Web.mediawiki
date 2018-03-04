@@ -16,4 +16,7 @@
 {| class="wikitable"
 | [[config.php|config.php]]
 | Pagina on es guarden els paràmetres de connexió amb la base de dades.
+|-
+| [[sesio_login.php|sesio_login.php]]
+| Pàgina per a redirigir fora del lògic si l'usuari ja ha iniciat sessió
 |}
