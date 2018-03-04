@@ -1,6 +1,7 @@
 ==Índex de consultes SQL==
+<source lang="sql">
 call login('$user_name','$pass_encipt')
-
+</source>
 ==Dependències de fitxers==
 ===php===
 *[[config.php|config.php]]
