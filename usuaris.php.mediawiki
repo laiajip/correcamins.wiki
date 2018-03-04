@@ -1,0 +1,20 @@
+==Índex de consultes SQL==
+===Verificació d'usuari (#xxx)===
+<source lang="sql">
+
+</source>
+==Dependències de fitxers==
+===php===
+
+
+===css===
+
+
+
+===bootstrap===
+
+==Índex de variables==
+
+==Codi==
+<source lang="php">
+</source>
