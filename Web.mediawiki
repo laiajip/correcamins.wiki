@@ -1,0 +1,19 @@
+==Contingut==
+===Estructural===
+{| class="wikitable"
+| [[index.php|index.php]]
+| Primera pàgina que veurà l'usuari en iniciar sessió, on es mostrà informació general i menús perquè es mogui per a les diferents opcions.
+|-
+| [[login.php|login.php]]
+| Pàgines per a fer el login dels usuaris.
+|-
+| [[error.php|error.php]]
+| Pàgina a la que es redirigirà en el cas que es trobi algun problema.
+|}
+
+
+===Utilitats===
+{| class="wikitable"
+| [[config.php|config.php]]
+| Pagina on es guarden els paràmetres de connexió amb la base de dades.
+|}
