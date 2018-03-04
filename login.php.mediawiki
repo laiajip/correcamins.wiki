@@ -1,0 +1,183 @@
+==Dependències de fitxers==
+===php===
+*[[config.php|config.php]]
+*[[sesio_login.php|sesio_login.php]]
+
+===css===
+
+===bootstrap===
+
+==Índex de variables==
+
+==Codi==
+<source lang="php">
+<!DOCTYPE html>
+<?php
+
+    //-------------------  Variables de Control  ---------------------------------------
+    $error = "";
+    
+    //-------------------- Parametres conexió Base de Dades  ---------------------------
+    include("config.php");
+
+    //-------------------- php sesion (Iniciem la sessió) ------------------------------
+    session_start();
+
+    //-------------------- Comprovem si hi ha una sessió iniciada ----------------------
+    include("sesio.php");
+
+
+    //-------------------- Iniciem la conexió amb la base de dades ---------------------
+    $conn = new mysqli($servername, $username, $password, $dbname);
+
+    //-------------------- Conferimem la conexió ---------------------------------------
+    if ($conn->connect_error) {
+        die("Connection failed: " . $conn->connect_error);
+        header("location: error.html");
+    }
+
+
+        //------- Mostrar per consola web estat de la conexio amb la base de dades -----
+        echo '<script>';
+        echo 'console.log('. json_encode( "Connected successfully" ) .')';
+        echo '</script>';
+
+
+
+    //------------------- Modul login --------------------------------------------------
+
+    if($_SERVER["REQUEST_METHOD"] == "POST") {
+        
+        
+        //------------ Extreiem el nom d'usuari ----------------------------------------
+        $user_name = $_POST['username'];
+        
+        //------------ Enciptat contrasenya---------------------------------------------
+        
+        $pass_raw = $_POST['password'];
+        
+        $pass_encipt = hash('sha512', $pass_raw);
+        
+        
+        //------------ Query a DB per a verifcar usari ---------------------------------
+        
+        $sql = "call login('$user_name','$pass_encipt')";
+        $result = $conn->query($sql);
+
+        if ($result->num_rows > 0) {
+        
+            while($row = $result->fetch_assoc()) {
+                if ($row["idUser"] != "") {
+                    
+                    
+                    //-------- php sesion (variables a mantenir) -----------------------
+                    $_SESSION["favcolor"] = $user_name;
+                    $_SESSION['on'] = true;
+                    
+                    
+                    //-Redirigir a index.php una vegada es confirma l'inici de sessió---  
+                    header("location: index.php");
+                }
+            }
+        
+        //----- Establim contingut del error en no confirmar l'inici de sessió----------  
+        }else{   
+            $error = "usuari o la contrasenya no cuincideixen";  
+        }
+    }
+
+
+    // ---------------------  Finalitzem la conexió  ----------------------------------- 
+    $conn->close();
+
+
+?>
+
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+      
+    <!---------------------------- titulo de capçalera ---------------------------------->
+    <title>ELs pergamins</title>
+
+    <!---------------------- Estils de la pagina bootstrap ------------------------------>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+      
+    <!---------------------- Estils de la pagina propis --------------------------------->
+    <link href="css/me.css" rel="stylesheet">
+      
+      
+  </head>
+  <body>
+      <div class="outer">
+          
+          <!------------------------Logo del esplai-------------------------------->
+          <div class="middle">
+              <div class="inner superior">
+                  
+                   <img src="imatges/logo.png" class="superior2" alt="logo esplai"> 
+                  
+              </div>
+              
+            <div class="inner logo_pos">
+
+            <!----------------------Formulari de login------------------------------>
+            <form action = "" method = "post">
+                
+              <!--------------------Nom D'usuari------------------------------------>
+              <div class="form-group">
+                <label for="exampleInputEmail1">Nom d'usuari</label>
+                <input type="text" class="form-control" placeholder="Nom d'usuari" name="username">
+              </div>
+              
+              <!--------------------Password---------------------------------------->
+              <div class="form-group">
+                <label for="exampleInputPassword1">Contrasenya</label>
+                <input type="password" class="form-control" placeholder="Contrasenya" name="password">
+              </div>
+                
+              <!-----------------Zona per a mostrar el error de login-------------->  
+              <div id="error_div" class="center">
+                <p id="p1"></p>
+              </div>
+                
+              <!-----------------Boto per a trametre les dades del fromualri------->
+              <div class="center">
+                  <button type="submit" class="btn btn-primary" style="width: 100%;" value="Submit">Entrar</button>
+              </div>
+
+                
+              
+            </form>
+                
+              </div>
+          </div>
+      </div>
+      
+      
+      
+      
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <!-- Include all compiled plugins (below), or include individual files as needed -->
+    <script src="js/bootstrap.min.js"></script>
+          
+      
+      <!--------- Mostrar el errror de login i posarlo de color vermell----------------->
+      <script type="text/javascript">
+        var img = '<?php echo $error;?>';
+          if (img != "") {
+              var elemento = document.getElementById("error_div");
+              elemento.className = "error";
+              document.getElementById('p1').innerHTML = "El nom d'usuari i la contrasenya són errònies";
+          };
+      </script>
+      
+  </body>
+</html>
+</html>
+</source>
