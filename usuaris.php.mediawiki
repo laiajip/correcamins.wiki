@@ -1,6 +1,5 @@
 ==Índex de consultes SQL==
 ===Creació d'usuaris (#002)===
-[[add_user|add_user]]
 <source lang="sql">
 "INSERT INTO usuaris (NomUsuari, Nom, Cognoms, Contrasenya) VALUES ('$user_nom', '$nom', '$cognom', '$pass_encipt')"
 </source>
