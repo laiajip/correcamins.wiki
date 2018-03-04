@@ -7,6 +7,9 @@
 | [[login.php|login.php]]
 | Pàgines per a fer el login dels usuaris.
 |-
+| [[users.php|users.php]]
+| Pàgines per a la gestio de les contes d'usuaris.
+|-
 | [[error.php|error.php]]
 | Pàgina a la que es redirigirà en el cas que es trobi algun problema.
 |}
