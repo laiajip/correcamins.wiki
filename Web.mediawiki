@@ -12,6 +12,9 @@
 |-
 | [[error.php|error.php]]
 | Pàgina a la que es redirigirà en el cas que es trobi algun problema.
+|-
+| [[plantilla|plantilla]]
+| Plantilla
 |}
 
 
