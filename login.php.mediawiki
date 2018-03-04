@@ -9,7 +9,7 @@
 
 ===bootstrap===
 *[[css/bootstrap.min.css|css/bootstrap.min.css]]
-
+*[[js/bootstrap.min.js|js/bootstrap.min.js]]
 ==Índex de variables==
 
 ==Codi==
