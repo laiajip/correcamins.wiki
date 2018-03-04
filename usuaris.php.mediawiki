@@ -1,5 +1,6 @@
 ==Índex de consultes SQL==
-===Verificació d'usuari (#xxx)===
+===Creació d'usuaris (#002)===
+[[add_user|add_user]]
 <source lang="sql">
 
 </source>
