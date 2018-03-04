@@ -1,5 +1,5 @@
 ==Índex de consultes SQL==
-===Verificació d'usuari(#001)===
+===Verificació d'usuari (#001)===
 <source lang="sql">
 call login('$user_name','$pass_encipt')
 </source>
