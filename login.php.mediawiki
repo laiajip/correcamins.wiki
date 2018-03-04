@@ -1,4 +1,5 @@
 ==Índex de consultes SQL==
+call login('$user_name','$pass_encipt')
 
 ==Dependències de fitxers==
 ===php===
